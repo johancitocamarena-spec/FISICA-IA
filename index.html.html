@@ -599,7 +599,7 @@ Si el usuario envía un audio, primero reconoce y transcribe brevemente lo que d
                     console.error("Error API Gemini:", err);
                     const errorMsg = {
                         role: 'model',
-                        content: `**Error al conectar con la plataforma:** ${err.message}\n\nVerifica que tenga permisos activos.`
+                        content: `**Error al conectar con la plataforma:** ${err.message}\n\nVerifica que tenga permisos activos o vuelva a enviar o comuniquese con el desarrollador.`
                     };
                     setChats(prev => prev.map(c =>
                         c.id === currentChatId ? { ...c, messages: [...c.messages, errorMsg] } : c
