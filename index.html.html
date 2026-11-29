@@ -497,7 +497,7 @@
 
                 const effectiveKey = (apiKey || DEFAULT_API_KEY).trim();
                 if (!effectiveKey) {
-                    setStatusBanner("Ingresa tu API Key de Gemini en DEFAULT_API_KEY antes de enviar.");
+                    setStatusBanner("Error de envío, avise al desarrollador o vuelva a intentar");
                     setTimeout(() => setStatusBanner(null), 4500);
                     return;
                 }
